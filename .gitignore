@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+D:\Sem 08\agentic ai\frosty-scoop-agent\.venv
