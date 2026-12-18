@@ -1,3 +1,4 @@
+# AI Systems Engineering for Agentic Workflows Laboratory - Exercise 01
 # Frosty Scoop — Ice Cream Shop Customer Care Agent (All 5 Workflows)
 
 All 5 agentic workflow patterns + the foundational Augmented LLM applied to **one single, simple agent**: customer care for **Frosty Scoop**, an ice cream shop.
